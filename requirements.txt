@@ -1,0 +1,11 @@
+fastapi
+uvicorn
+python-dotenv
+firebase-admin
+requests
+python-multipart
+Pillow # For image processing, might not be strictly needed by your current code but good to have for image uploads
+clarifai-grpc
+grpcio
+protobuf
+google-generativeai # For Google Gemini
